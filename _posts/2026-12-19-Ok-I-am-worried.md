@@ -18,7 +18,7 @@ I am more worried about the "people" controlling AI.
 As you can see, a pattern emerges. What I am trying to implicitly say is: look up their Wikipedia pages, especially the section "Early Life".
 
 These people are soulless and anti-human. A good neologism would be [TESCREAL](https://en.wikipedia.org/wiki/TESCREAL), created by computer scientist Timnit Gebru and philosopher Émile P. Torres.
-It describes the behaviour and the thinking of these people. For a better understanding, please read, I really encourage you to read this, [Article](https://www.iankduncan.com/commentary/2026-09-16-sex-ai-and-the-apocalypse), written by the software engineer, and his [follow-up](https://www.iankduncan.com/commentary/2026-10-15-who-owns-the-machines).
+It describes the behaviour and the thinking of these people. For a better understanding, please read, I really encourage you to read this, [Article](https://www.iankduncan.com/commentary/2026-09-16-sex-ai-and-the-apocalypse), written by the software engineer Ian K. Duncan, and his [follow-up](https://www.iankduncan.com/commentary/2026-10-15-who-owns-the-machines).
 Dear reader, I genuinely encourage you to read this; it only takes 15 minutes of your time.
 
 I will quickly explain what [TESCREAL](https://en.wikipedia.org/wiki/TESCREAL) actually means.
