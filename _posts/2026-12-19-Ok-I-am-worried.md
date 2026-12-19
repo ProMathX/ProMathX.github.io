@@ -10,12 +10,14 @@ Alright, it is December the 19th and a lot has happened.
 
 I am genuinely worried about the future development of Artificial Intelligence, not because I am afraid of the technology. In the end, AI doesn't reason; it calculates the probability of what you want to hear.
 I am more worried about the "people" controlling AI.
-1. Sam Altman
-2. Dario Amodei
-3. Peter Thiel
-4. Elon Musk
+1. Sam Altman ([who allegedly raped his sister, probably to deny the fact that he is a homosexual](https://www.theguardian.com/technology/2026/oct/20/judge-dismisses-sam-altman-sister-lawsuit)
+2. Dario Amodei (isn't really better of)
+3. Peter Thiel ([born in Frankfurt, lived his early life in apartheid SA, endorsing the government of apartheid SA](https://de.wikipedia.org/wiki/Peter_Thiel))
+4. Elon Musk ( [born in apartheid SA, from a wealthy family exploiting the people of SA with a sexual offender as a father,](https://www.theguardian.com/us-news/2025/sep/23/errol-elon-musk-father-sexual-abuse-accusations)[also bagging Epstein to visit his island btw](https://www.theguardian.com/technology/2026/jan/30/elon-musk-epstein-files-island-visits))
+5. Eliezer Yudkowsky (claiming he is for AI regulation, only on the companies, not on the ideas, belongs into the same category as the others )
+6. Nick Land (the father of accelerationism, is not a transhumanist, more like a posthumanist, however delusional and dangerous just like the others)
 
-As you can see, a pattern emerges. What I am trying to implicitly say is: look up their Wikipedia pages, especially the section "Early Life".
+As you can see, a pattern emerges.
 
 These people are soulless and anti-human. A good neologism would be [TESCREAL](https://en.wikipedia.org/wiki/TESCREAL), created by computer scientist Timnit Gebru and philosopher Émile P. Torres.
 It describes the behaviour and the thinking of these people. For a better understanding, please read, I really encourage you to read this, [Article](https://www.iankduncan.com/commentary/2026-09-16-sex-ai-and-the-apocalypse), written by the software engineer Ian K. Duncan, and his [follow-up](https://www.iankduncan.com/commentary/2026-10-15-who-owns-the-machines).
