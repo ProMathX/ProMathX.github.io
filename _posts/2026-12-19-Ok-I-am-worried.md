@@ -1,4 +1,4 @@
-<img width="1024" height="683" alt="image" src="https://github.com/user-attachments/assets/ca852bf3-ae5d-4039-b18d-ba2606007213" />---
+---
 layout: post
 title: Ok, I am worried
 author: Kernkraftwerk
@@ -17,7 +17,8 @@ I am more worried about the "people" controlling AI.
 5. Eliezer Yudkowsky (claiming he is for AI regulation, only on the companies, not on the ideas, belongs into the same category as the others )
 6. Nick Land (the father of accelerationism, is not a transhumanist, more like a posthumanist, however delusional and dangerous just like the others)
 
-As you can see, a pattern emerges
+As you can see, a pattern emerges [Alt](https://upload.wikimedia.org/wikipedia/commons/c/c0/Isaac_Herzog_meeting_with_Sam_Altman%2C_June_2023_%28GPOABG244%29.jpeg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+
 
 
 These people are soulless and anti-human. A good neologism would be [TESCREAL](https://en.wikipedia.org/wiki/TESCREAL), created by computer scientist Timnit Gebru and philosopher Émile P. Torres.
